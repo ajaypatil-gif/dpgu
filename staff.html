@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Staff Portal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="container">
+  <div class="header">
+    <h2>Staff Grievance Panel</h2>
+   <button class="btn" onclick="location.href='home.html'">Logout</button>
+
+  </div>
+
+  <h3>Submit Staff Grievance</h3>
+  <form id="staffGrievanceForm">
+    <label>Category</label>
+    <select id="grievanceType" required></select>
+
+    <label>Issue</label>
+    <textarea id="staffIssue" required></textarea>
+
+    <input type="file" id="staffEvidence" />
+    <button class="btn">Submit</button>
+  </form>
+
+  <h3>All Grievances</h3>
+  <table id="adminTable">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Category</th>
+        <th>Issue</th>
+        <th>Date & Time</th>
+        <th>Status</th>
+        <th>Reply</th>
+        <th>Action</th>
+        <th>Video</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

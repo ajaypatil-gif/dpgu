@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Grievance Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Student Grievance Portal</h2>
+  <p>Welcome, <span id="studentUser"></span></p>
+
+  <button class="btn" onclick="location.href='home.html'">Logout</button>
+
+  <form id="grievanceForm">
+    <label>Grievance Category</label>
+    <select id="grievanceType" required></select>
+
+    <label>Describe your issue</label>
+    <textarea id="issue" required placeholder="Explain your grievance clearly"></textarea>
+
+    <label>Upload Supporting Video (optional)</label>
+    <input type="file" id="videoEvidence" accept="/*">
+
+
+    <button type="submit" class="btn">Submit Grievance</button>
+  </form>
+
+  <h3>Your Submitted Grievances</h3>
+  <table id="studentTable">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Category</th>
+        <th>Issue</th>
+        <th>Date</th>
+        <th>Status</th>
+        <th>Reply</th>
+        <th>Evidence</th>
+        
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

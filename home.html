@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DYP DPU - Login</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="login-container">
+    <div class="left-panel">
+      <img src="logo.png" alt="DYP DPU Logo" class="logo-img" />
+    </div>
+    <div class="right-panel">
+      <h1 class="logo-text">DPGU</h1>
+      <h2 class="subtitle">DPGU’s 
+School of Management and Research 
+Student Grievance Portal</h2>
+      
+
+      <div class="login-box">
+        <div class="role-select">
+          <button id="studentBtn" class="role active">Student</button>
+          <button id="staffBtn" class="role">Staff</button>
+          <button id="directorBtn" class="role">Director</button>
+        </div>
+
+        <form id="loginForm">
+          <label>Username</label>
+          <input type="text" id="username" required />
+
+          <label>Password</label>
+          <input type="password" id="password" required />
+
+          <button type="submit" class="btn submit">Submit</button>
+          <p>Don't have an account? <a href="student_reg.html">Create Account</a></p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
